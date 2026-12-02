@@ -538,5 +538,14 @@
     "params_b": 32.0,
     "vram_q4": 21.3,
     "date": "2026-11-05"
+  },
+  {
+    "model_name": "Deepseek V4.1 Flash",
+    "slug": "deepseek-v41-flash-vram-requirements-calculator",
+    "title": "Deepseek V4.1 Flash VRAM Requirements, GGUF Quantization & GPU Calculator (2026)",
+    "description": "Calculate exact GPU VRAM and Unified Memory needed to run Deepseek V4.1 Flash (32.0B) in FP16 (66.2GB), Q8_0 (36.4GB), and Q4_K_M (21.3GB) with Ollama or llama.cpp.",
+    "params_b": 32.0,
+    "vram_q4": 21.3,
+    "date": "2026-12-02"
   }
 ]
