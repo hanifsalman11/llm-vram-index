@@ -547,5 +547,14 @@
     "params_b": 32.0,
     "vram_q4": 21.3,
     "date": "2026-12-02"
+  },
+  {
+    "model_name": "Gaming",
+    "slug": "gaming-vram-requirements-calculator",
+    "title": "Gaming VRAM Requirements, GGUF Quantization & GPU Calculator (2026)",
+    "description": "Calculate exact GPU VRAM and Unified Memory needed to run Gaming (32.0B) in FP16 (66.2GB), Q8_0 (36.4GB), and Q4_K_M (21.3GB) with Ollama or llama.cpp.",
+    "params_b": 32.0,
+    "vram_q4": 21.3,
+    "date": "2026-12-09"
   }
 ]
