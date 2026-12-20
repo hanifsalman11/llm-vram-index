@@ -556,5 +556,23 @@
     "params_b": 32.0,
     "vram_q4": 21.3,
     "date": "2026-12-09"
+  },
+  {
+    "model_name": "Gemma 4",
+    "slug": "gemma-4-vram-requirements-calculator",
+    "title": "Gemma 4 VRAM Requirements, GGUF Quantization & GPU Calculator (2026)",
+    "description": "Calculate exact GPU VRAM and Unified Memory needed to run Gemma 4 (32.0B) in FP16, Q8_0, and Q4_K_M with Ollama or llama.cpp.",
+    "params_b": 32.0,
+    "vram_q4": 21.3,
+    "date": "2026-12-20"
+  },
+  {
+    "model_name": "Rdr2",
+    "slug": "rdr2-vram-requirements-calculator",
+    "title": "Rdr2 VRAM Requirements, GGUF Quantization & GPU Calculator (2026)",
+    "description": "Calculate exact GPU VRAM and Unified Memory needed to run Rdr2 (32.0B) in FP16, Q8_0, and Q4_K_M with Ollama or llama.cpp.",
+    "params_b": 32.0,
+    "vram_q4": 21.3,
+    "date": "2026-12-20"
   }
 ]
